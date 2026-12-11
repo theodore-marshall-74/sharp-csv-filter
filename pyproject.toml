@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sharp-csv-filter"
+version = "0.1.7"
+description = "Lightweight Python CLI utility (c75e04) for csv filter with clean stdout formatting."
+authors = [{ name = "theodore-marshall-74" }]
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+csv-filter = "csv_filter.cli:main"
